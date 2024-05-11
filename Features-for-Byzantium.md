@@ -1,1 +1,0 @@
-Below follows a list of features for the Byzantine Empire. Click on the different links to see what the mod has to offer, or if you want to take a look at the different features in more detail.
