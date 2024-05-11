@@ -1,18 +1,19 @@
 The Byzantine Empire has, as the mod name sugggests, received the most attention from this mod. Ranging from new starting flavour to endgame content, below follows several links to the different features included in the mod for the country. Visit the links for in-depth information about each mechanic.
 
-### New government mechanics: 
+### Government mechanics: 
+The mod features three new government mechanics for Byzantium:
 * Byzantine Bureaucracy, representing 6 different logothetes (Accountants) of the Empire
 * Pronoiar, representing the Byzantine non-hereditary taxable land grants
 * Byzantine Militarization, representing the Komnenoi Warrior Emperors where the Emperor would lead the Imperial Tagmatic Armies.
 
-### New historical Byzantine Advisors, Generals and Admirals: 
+### Setup Changes:
+New historical Byzantine Advisors, Generals and Admirals: 
 * Demetrios Palaiologos Kantakouzenos, the Mesazon of John VIII 
 * Andronikos Palaiologos Kantakouzenos, the Grand Domestic of John VIII
 * Giovanni Guistiniani, Protostrator of Constantine XI
 * Gregorios Gemisthos Plethon, the Byzantine Scholar who partook in the Council of Florence and was part of the late Byzantine Renaissance 
 * Loukas Notaras, the last Megas Doux of the Byzantine Empire (And later Mesazon, replacing Demetrios Palaiologos Kantakouzenos).
 
-### New Starting Penalties
 New starting modifiers that the country needs to rid itself of, each revoked through a mission in the Byzantine Mission Tree:
 * Foreign Fleet, giving -5% Disengagement Chance, -10% Ship Durability and -50% National Sailors Modifier
 * Council of Florence, giving -3 Tolerance of True Faith and +25 Relations with Heretics
