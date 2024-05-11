@@ -1,12 +1,12 @@
 The Byzantine Empire has, as the mod name sugggests, received the most attention from this mod. Ranging from new starting flavour to endgame content, below follows several links to the different features included in the mod for the country. Visit the links for in-depth information about each mechanic.
 
-### Government mechanics: 
+## Government mechanics: 
 The mod features three new government mechanics for Byzantium:
 * Byzantine Bureaucracy, representing 6 different logothetes (Accountants) of the Empire
 * Pronoiar, representing the Byzantine non-hereditary taxable land grants
 * Byzantine Militarization, representing the Komnenoi Warrior Emperors where the Emperor would lead the Imperial Tagmatic Armies.
 
-### Setup Changes:
+## Setup Changes:
 New historical Byzantine Advisors, Generals and Admirals: 
 * Demetrios Palaiologos Kantakouzenos, the Mesazon of John VIII 
 * Andronikos Palaiologos Kantakouzenos, the Grand Domestic of John VIII
@@ -23,7 +23,7 @@ New starting modifiers that the country needs to rid itself of, each revoked thr
 
 6 negative estate privileges, representing the Latifundia, Dynatoi land holdings of the Byzantine Empire at the time given as a result of hereditary Pronoiar land grants, causing issues for the state apparatus leaving them with little resources for themselves. These are the Kantakouzenos, Philantropenos, Metochites, Choumnos, Melissenos and Tornikes. Revoking them is a requirement for a mission, and each will spawn _large _rebel armies, pratically making each one a minor civil war.
 
-### New Missions
+## New Missions
 A brand new mission tree with a grant total of 123 missions spanning 44 rows, out of which 69 are flavour missions.
 * The missions, both flavour and conquests, span the entirety of the Roman Empire, as well as some alt-history ones such as a Byzantine East Indian Trade Company, and an Atlantean colony.
 * Flavour missions deal with the Theme System, the Exarch system, religion, development of regions, estates, production of certain regions, and more.
@@ -32,7 +32,7 @@ Two new estates: The Generals (Strategoi) and the Exarches (Exarchoi)
 * The Generals feature 8 Estate Agendas, an estate disaster (Military Coup), 10 estate privileges and 14 pulsing estate events
 * The Exarches feature 6 estate privileges, 3 pulsing estate events and an estate disaster (Exarch Independence)
 
-### New Monuments
+## New Monuments
 Five new monuments:
 * Hippodrome of Constantinople
 * Circus Maximus
@@ -40,7 +40,7 @@ Five new monuments:
 * Great Harbor of Carthage
 * Library of Alexandria
 
-### New Events
+## New Events
 New Flavour Event chains:
 * The Library of Alexandria books, started by rebuilding the Library of Alexandria through decisions
 * The Chariot Races, started by rebuilding the Hippodrome of Constantinople through returning the Triumphal Quadriga when sacking the city of Venice
@@ -59,7 +59,7 @@ New Flavour Events:
 * Rediscovery of Greek Fire
 * Cimmerian Bosporus
 
-### Other new content:
+## Other new content:
 New Advisor Types:
 * Military General, unique advisor from the Generals Estate, giving +1 Yearly Army Tradition
 * Provincial Governor, unique advisor from the Exarches Estate, giving -10% Core Creation Cost
@@ -82,7 +82,7 @@ Two new Disasters:
 * Succession Crisis, a disaster that allows you to change the Byzantine Imperial dynasty, perhaps getting a Personal Union in the process.
 * Union of Two Churches, a disaster that will settle whether you flip Catholic, or remain Orthodox and deal with the repercussions of the Council of Florence
 
-### DLC Features:
+## DLC Features:
 Retooling of King of Kings and Purple Phoenix features:
 * Most features in the DLCs have been removed, with the exception of some.
 * The Pronoia subjects have been renamed to Curopalates and Katepanates, respectively, but otherwise function identical to their King of Kings counterparts.
