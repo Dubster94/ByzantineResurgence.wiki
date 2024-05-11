@@ -1,9 +1,9 @@
 The Byzantine Empire has, as the mod name sugggests, received the most attention from this mod. Ranging from new starting flavour to endgame content, below follows several links to the different features included in the mod for the country. Visit the links for in-depth information about each mechanic.
 
 ### New government mechanics: 
-*Byzantine Bureaucracy, representing 6 different logothetes (Accountants) of the Empire
-*Pronoiar, representing the Byzantine non-hereditary taxable land grants
-*Byzantine Militarization, representing the Komnenoi Warrior Emperors where the Emperor would lead the Imperial Tagmatic Armies.
+* Byzantine Bureaucracy, representing 6 different logothetes (Accountants) of the Empire
+* Pronoiar, representing the Byzantine non-hereditary taxable land grants
+* Byzantine Militarization, representing the Komnenoi Warrior Emperors where the Emperor would lead the Imperial Tagmatic Armies.
 
 ### New historical Byzantine Advisors, Generals and Admirals: 
 * Demetrios Palaiologos Kantakouzenos, the Mesazon of John VIII 
