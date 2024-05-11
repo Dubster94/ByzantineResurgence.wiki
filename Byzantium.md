@@ -70,6 +70,8 @@ New Decisions:
 
 New Eastern Unit types - integrated from Renovatio Imperii
 
+Dynamic province names for the entirety of the Roman Empire in a mix of Ancient/Byzantine Greek where appropriate.
+
 Two new Disasters:
 * Succession Crisis, a disaster that allows you to change the Byzantine Imperial dynasty, perhaps getting a Personal Union in the process.
 * Union of Two Churches, a disaster that will settle whether you flip Catholic, or remain Orthodox and deal with the repercussions of the Council of Florence
