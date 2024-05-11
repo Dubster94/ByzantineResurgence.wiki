@@ -60,7 +60,7 @@ New Flavour Events:
 * Cimmerian Bosporus
 
 ### Other new content:
-New Advisors:
+New Advisor Types:
 * Military General, unique advisor from the Generals Estate, giving +1 Yearly Army Tradition
 * Provincial Governor, unique advisor from the Exarches Estate, giving -10% Core Creation Cost
 
