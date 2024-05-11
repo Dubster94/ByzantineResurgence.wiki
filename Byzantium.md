@@ -88,6 +88,7 @@ Retooling of King of Kings and Purple Phoenix features:
 * The Pronoia subjects have been renamed to Curopalates and Katepanates, respectively, but otherwise function identical to their King of Kings counterparts.
 * The Government reforms exist the same way except the Theme System one, which has been replaced with the mod's own version.
 * The Purple Phoenix pulsing events have been repurposed for the Byzantine Bureaucracy government mechanic.
-* Several rewards, systems and a lot of content use DLC mechanics. It is therefore recommended to use most of the DLCs when playing with this mod.
+
+Several rewards, systems and a lot of content use DLC mechanics from other DLCs. The best user experience is therefore obtained with all the DLCs when playing with this mod.
 
 And probably more things I have forgotten to list.
