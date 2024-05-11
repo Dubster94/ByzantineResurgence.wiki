@@ -21,7 +21,7 @@ New starting modifiers that the country needs to rid itself of, each revoked thr
 
 6 negative estate privileges, representing the Latifundia, Dynatoi land holdings of the Byzantine Empire at the time given as a result of hereditary Pronoiar land grants, causing issues for the state apparatus leaving them with little resources for themselves. These are the Kantakouzenos, Philantropenos, Metochites, Choumnos, Melissenos and Tornikes. Revoking them is a requirement for a mission, and each will spawn _large _rebel armies, pratically making each one a minor civil war.
 
-A brand new mission tree with a grant total of 123 missions, out of which 69 are flavour missions.
+A brand new mission tree with a grant total of 123 missions spanning 44 rows, out of which 69 are flavour missions.
 * The missions, both flavour and conquests, span the entirety of the Roman Empire, as well as some alt-history ones such as a Byzantine East Indian Trade Company, and an Atlantean colony.
 * Flavour missions deal with the Theme System, the Exarch system, religion, development of regions, estates, production of certain regions, and more.
 
