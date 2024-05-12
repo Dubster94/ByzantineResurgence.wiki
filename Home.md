@@ -3,3 +3,4 @@ This is the wikipage for the mod Byzantine Resurgence. In here, the mod's featur
 Below follows links to different pages that may be of use.
 
 [Content for the Byzantine Empire](https://github.com/Dubster94/ByzantineResurgence/wiki/Byzantium)
+[Content for the Latin Empire](https://github.com/Dubster94/ByzantineResurgence/wiki/Latin-Empire)
