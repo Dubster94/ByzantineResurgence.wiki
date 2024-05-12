@@ -1,0 +1,1 @@
+This page showcases the content for the Latin Empire. Page is currently under construction. A lot of the Latin Imperial content is unfortunately outdated as well.
