@@ -1,0 +1,1 @@
+This page showcases the content for Armenia. Page is currently under construction. A lot of the Latin Imperial content is unfortunately outdated as well, and a bunch was replaced by the DLC content introduced in King of Kings.
