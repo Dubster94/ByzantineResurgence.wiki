@@ -1,0 +1,1 @@
+This page showcases the content for Trebizond. Page is currently under construction. A lot of the Trebizoner content is unfortunately outdated as well, and was replaced by the DLC content in Winds of Change.
